@@ -35,7 +35,7 @@ may exist.
 negative and positive controls) and `alt_verify.c` (independent C
 prefix-difference check). Details in `README.md`.
 
-**Repository:** REPO_URL_PLACEHOLDER
+**Repository:** https://github.com/davidbp87-droid/erdos-357-segment-sums-32 (initial commit 6e12a12)
 
 Signed: David Balsa <davidbp87@gmail.com>
 
