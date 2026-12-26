@@ -1,5 +1,8 @@
 # Submission — Erdős Problem #357 (finite partial result)
 
+> **Correction / citation update (2026-12-26).** This result is **superseded** (submission as28oe): mj996t gives 32 terms ending at 89. A new advance would be 32 terms ending at ≤88, or 33 terms. Any novelty/record wording below for the 32-term sequence ending at 98 is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Problem.** Erdős #357 (Erdős–Harzheim): let $f(N)$ be the largest $k$
 such that some $1\le a_1<\cdots<a_k\le N$ have all consecutive-block sums
 pairwise distinct; how does $f(N)$ grow, and is $f(N)=o(N)$? $A(n)$
